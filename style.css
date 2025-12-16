@@ -1,0 +1,31 @@
+.div{
+         height: 100px;
+         width: 100px;
+         border: 2px solid black;
+         border-radius: 10px;
+            align-content: center;
+         display: inline-flex;
+}
+#headings{
+           font-family: cursive;
+           justify-self: center;
+}
+
+#main{
+    justify-self: center;
+    padding-top: 10%;
+    height: 450px;
+    width: 450px;
+}
+#one{
+    background-color: rgb(192, 127, 81);
+}
+#two{
+    background-color: rgb(23, 86, 23);
+}
+#three{
+    background-color: rgb(249, 3, 52);
+}
+#four{
+    background-color: rgb(247, 247, 22);
+}
